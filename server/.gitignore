@@ -5,7 +5,7 @@
 
 # dependencies
 /node_modules/
-/.pnp
+.pnp
 .pnp.js
 
 # testing
@@ -16,8 +16,11 @@
 
 # misc
 .DS_Store
+
+# Environment files
+.env
 .env.local
-.env.development.ålocal
+.env.development.local
 .env.test.local
 .env.production.local
 

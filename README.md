@@ -1,19 +1,19 @@
-# GrowCRM: Real Estate Agency Management System
+# Real Estate Agency Management System
 
-GrowCRM is a comprehensive management system designed to streamline the processes of real estate agencies. It provides a centralized platform for managing various aspects of real estate operations, including lead management, analytics, project and inventory management, task management, notifications, role-based authentication, client and employee management, invoices and cashflow management, approvals management, and more.
+This Management System is a full-stack application designed to simplify and streamline customer, sales, and operations management. It provides a centralized interface for handling leads, tasks, inventory, projects, approvals, user roles, and notifications.
+This project demonstrates full-stack engineering using the MERN stack, focusing strongly on backend architecture, modular APIs, and scalable design.
 
 ## Key Features
 
-- **Lead Management**: Efficiently capture, track, and manage leads throughout the sales pipeline.
+- **Lead Management**: Add, track, and manage leads through different stages of the sales pipeline.
 - **Analytics**: Gain valuable insights into key performance metrics and trends with powerful analytics tools.
-- **Project, Society, and Inventory Management**: Organize and manage projects, societies, and inventory listings with ease.
-- **Task Management**: Assign tasks, track progress, and ensure timely completion of projects and assignments.
-- **Notifications**: Stay informed with real-time notifications for important updates, reminders, and events.
+- **Project, Society, and Inventory Management**:Manage projects, societies, units, and property listings seamlessly.
+- **Task Management**:Assign tasks, set deadlines, track progress, and collaborate with team members.
+- **Notifications**: Receive real-time alerts for approvals, tasks, updates, and system events.
 - **Role-based Authentication**: Control access and permissions with role-based authentication and authorization.
 - **Client Management**: Maintain detailed records of clients, including contact information, preferences, and interactions.
-- **Employee Management**: Manage employee information, schedules, roles, and performance evaluations.
 - **Invoices and Cashflow Management**: Generate invoices, track payments, and manage cashflow effectively.
-- **Approvals Management**: Streamline approval processes for various transactions, contracts, and documents.
+- **Approvals Management**: Approve requests, documents, and actions in a structured workflow.
 - **Other Features**: Additional features include document management, calendar integration, reporting tools, and events.
 
 ## Tech Stack
@@ -26,63 +26,8 @@ GrowCRM is a comprehensive management system designed to streamline the processe
 - **Backend**:
   - Node.js
   - Express.js
-  - MongoDB
+  - MongoDB(Atlas / local)
 
-## Live Demo
-
-Check out the live demo of crm [here](https://growmarketing.netlify.app/).
-
-
-## Installation and Setup
-
-1. **Clone the Repository**: Use `git clone` to clone this repository to your local machine.
-   ```bash
-   git clone https://github.com/naumanch969/crm.git
-   ```
-
-2. Install Dependencies
-There are two main directories inside this project: client for the frontend and server for the backend. You'll need to install dependencies for both.
-
-a. Frontend (Client)
-
-Navigate to the client directory:
-   ```bash
-   cd crm/client
-   ```
-Install the required dependencies using npm:
-   ```bash
-   npm install --legacy-peer-deps
-   ```
-Start the frontend development server:
-   ```bash
-   npm run dev
-   ```
-
-b. Backend (Server)
-
-Navigate to the server directory:
-   ```bash
-   cd crm/server
-   ```
-Install the backend dependencies:
-   ```bash
-   npm install --legacy-peer-deps
-   ```
-Start the backend development server:
-   ```bash
-   npm run dev
-   ```
-
-3. Configure Environment Variables
-In both the client and server directories, create a .env file in the root directory.
-Define the necessary environment variables for both the frontend and backend. Samples can be found in .env.example file
-
-4. **Start the Development Server**:
-   - After installing dependencies and configuring environment variables, start the development server:
-     ```bash
-     npm start
-     ```
-   - The application will be accessible at `http://localhost:3000` in your web browser.
 
 ## Usage
 
@@ -114,18 +59,6 @@ Define the necessary environment variables for both the frontend and backend. Sa
    - Generate reports and analyze key performance metrics.
    - Gain insights into sales performance, customer behavior, and market trends.
 
----
 
-## Contact
-
-Have questions or feedback? Feel free to reach out to me:
-
-- Email: naumanch969@gmail.com
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/naumanch)
-
-
-Feel free to explore, test, and customize GrowCRM to meet the specific needs of your real estate agency. If you encounter any issues or have suggestions for improvements, please feel free to open an issue or submit a pull request. 
-
-Happy managing!
 
 
